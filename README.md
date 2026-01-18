@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi, I'm Sephia 👋
 
-<!--
-**sephiaspp/sephiaspp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student.
 
-Here are some ideas to get you started:
+Currently learning:
+- Web development (HTML, CSS, PHP, MySQL)
+- Mobile development (Flutter & Java - basic)
+- Basic UI/UX using Figma
+- Basic IoT with Arduino Uno
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+This GitHub contains academic and learning projects
+yang dikerjakan selama kuliah dan belajar mandiri.
+
+### Academic Projects
+- SIP 2025 – Sistem Informasi Project  
+  https://github.com/Proyek-Konsulitasi-Kelompok-2-2025/SIP2025
